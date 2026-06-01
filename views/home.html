@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Simple E-Commerce</title>
+    <link rel="stylesheet" href="/css/style.css">
+</head>
+<script src="/js/cart.js"></script>
+<body>
+
+<nav>
+    <h1>Simple E-Commerce Store</h1>
+
+    <a href="/cart">🛒 Cart</a>
+
+    <a href="/register">Register</a>
+
+    <a href="/login">Login</a>
+</nav>
+
+<div class="products">
+
+    <div class="card">
+        <img src="images/blue shirt.jpeg">
+        <h2>Blue Shirt</h2>
+        <p>₹999</p>
+        <button onclick="addToCart('Blue Shirt',999)">
+            Add To Cart
+        </button>
+        <a href="/product">
+    <button>View Details</button>
+</a>
+    </div>
+
+    <div class="card">
+        <img src="images/hoodie.jpeg">
+        <h2>Black Hoodie</h2>
+        <p>₹1499</p>
+        <button onclick="addToCart('Black Hoodie',1499)">
+            Add To Cart
+        </button>
+        <a href="/product">
+    <button>View Details</button>
+</a>
+    </div>
+
+    <div class="card">
+        <img src="images/jeans.jpeg">
+        <h2>Jeans</h2>
+        <p>₹1299</p>
+        <button onclick="addToCart('Jeans',1299)">
+            Add To Cart
+        </button>
+        <a href="/product">
+    <button>View Details</button>
+</a>
+    </div>
+
+</div>
+
+</body>
+</html>
